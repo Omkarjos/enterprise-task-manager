@@ -1,33 +1,41 @@
 # Enterprise Task Manager
 
-A backend application for an enterprise task management system, built using **Java and Spring Boot**. The project is structured to provide a foundation for developing secure, scalable task-management APIs with database persistence and application monitoring.
+A Java-based backend project built using **Java 21 and Spring Boot**. The project aims to provide a foundation for developing REST APIs for enterprise task management, with security, database persistence, and automated testing planned for future development.
 
 ## 🚀 Features
 
-* Spring Boot backend application
-* RESTful web application foundation
-* Database integration using Spring Data JPA
-* PostgreSQL database support
-* Spring Security integration
-* Request validation
-* Application monitoring with Spring Boot Actuator
-* Lombok for reducing boilerplate code
-* Maven-based project management
-* Unit testing with Spring Boot Test
+### Implemented
+- Spring Boot backend application
+- REST API application foundation
+- Spring MVC
+- Request validation support
+- Spring Boot Actuator integration
+- Lombok for reducing boilerplate code
+- Maven-based project management
+
+### Planned
+- [ ] Spring Security integration
+- [ ] User authentication and authorization
+- [ ] PostgreSQL database integration
+- [ ] Spring Data JPA persistence
+- [ ] Task creation, updating and deletion APIs
+- [ ] Unit testing with JUnit and Spring Boot Test
+- [ ] API error handling and response standardization
 
 ## 🛠️ Technologies Used
 
-* **Java 21**
-* **Spring Boot 4.1.0**
-* **Spring MVC**
-* **Spring Data JPA**
-* **Spring Security**
-* **Spring Validation**
-* **PostgreSQL**
-* **Spring Boot Actuator**
-* **Lombok**
-* **Maven**
-* **JUnit**
+| Technology | Purpose |
+|---|---|
+| Java 21 | Programming language |
+| Spring Boot | Backend framework |
+| Spring MVC | REST API development |
+| Spring Validation | Request validation |
+| Spring Boot Actuator | Application monitoring |
+| Lombok | Boilerplate reduction |
+| Maven | Dependency management |
+| PostgreSQL | Planned database |
+| Spring Security | Planned security implementation |
+| JUnit | Planned unit testing |
 
 ## 📁 Project Structure
 
@@ -61,92 +69,99 @@ enterprise-task-manager/
 
 ## ⚙️ Requirements
 
-Before running the project, make sure you have:
+Before running the application, make sure you have:
 
-* Java 21 or later
-* Maven 3.9+
-* PostgreSQL
-* Git
+- Java 21 or later
+- Maven 3.9+
+- Git
 
-## ▶️ Running the Application
+## ▶️ Getting Started
 
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Omkarjos/enterprise-task-manager.git
-cd enterprise-task-manager
 ```
 
-Navigate to the Spring Boot project:
+### 2. Navigate to the Project
 
 ```bash
-cd taskmanager/taskmanager
+cd enterprise-task-manager/taskmanager/taskmanager
 ```
 
-Run the application using Maven:
+### 3. Run the Application
 
-```bash
-./mvnw spring-boot:run
-```
-
-On Windows:
+**Windows:**
 
 ```bash
 mvnw.cmd spring-boot:run
 ```
 
-## 🧪 Running Tests
-
-Run the test suite with:
+**Linux / macOS:**
 
 ```bash
-./mvnw test
+./mvnw spring-boot:run
 ```
 
-On Windows:
-
-```bash
-mvnw.cmd test
-```
+The application will start using the configured Spring Boot settings.
 
 ## 🔐 Security
 
-The project includes **Spring Security** as a foundation for implementing authentication and authorization. Security configuration can be extended according to the application's requirements.
+**Status: Planned**
 
-## 🗄️ Database
+Spring Security integration is planned for future development.
 
-The project uses **PostgreSQL** as its database and **Spring Data JPA** for persistence and database interaction.
+The intended implementation includes:
+- User authentication
+- Role-based authorization
+- Secure API endpoints
 
-Database configuration can be added to:
+## 🗄️ Database Integration
 
-```text
-src/main/resources/application.properties
-```
+**Status: Planned**
 
-Example:
+PostgreSQL and Spring Data JPA integration are planned for future development.
 
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/taskmanager
-spring.datasource.username=your_username
-spring.datasource.password=your_password
-```
+The intended database functionality includes:
+- Database connectivity
+- Entity management
+- Data persistence
+- CRUD operations for task management
 
-Do not commit real database passwords or other sensitive credentials to GitHub.
+## 🧪 Testing
+
+**Status: Planned**
+
+Automated unit testing using JUnit and Spring Boot Test is planned.
+
+Future testing will cover:
+- Service-layer logic
+- REST API endpoints
+- Request validation
+- Application functionality
 
 ## 📊 Monitoring
 
-Spring Boot Actuator is included to support application monitoring and health checks.
+Spring Boot Actuator is included in the project dependencies to provide application monitoring capabilities.
 
-## 🎯 Project Objective
+## 🎯 Project Objectives
 
-The objective of this project is to build a maintainable and scalable backend foundation for managing enterprise tasks while gaining practical experience with **Spring Boot, REST APIs, database persistence, security, validation, and Java backend development**.
+The main objective of this project is to develop a maintainable backend application for enterprise task management while gaining practical experience with:
+
+- Java backend development
+- Spring Boot architecture
+- REST API development
+- Request validation
+- Database integration
+- Application security
+- Software testing
 
 ## 👨‍💻 Author
 
 **Omkar Joshi**
 
-GitHub: [Omkarjos](https://github.com/Omkarjos)
+- GitHub: https://github.com/Omkarjos
 
 ## 📄 License
 
-This project is intended for educational and portfolio purposes.
+This project is developed for educational and portfolio purposes.
